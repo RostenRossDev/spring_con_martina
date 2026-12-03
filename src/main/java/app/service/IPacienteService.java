@@ -4,10 +4,11 @@ import java.util.List;
 
 import app.entities.Paciente;
 import dto.DtoPaciente;
+import dto.response.PacienteResponseDto;
 
 public interface IPacienteService { //en las interfaces van las definiciones de un metodo
 	
-    List<Paciente> findAll();
+    List<PacienteResponseDto> findAll();
     List<Paciente> findAllOrder();
     List<Paciente> findByDni(String dni);
     List<Paciente> findByDomainEmail(String domain);

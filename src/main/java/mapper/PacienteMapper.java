@@ -2,6 +2,7 @@ package mapper;
 
 import app.entities.Paciente;
 import dto.DtoPaciente;
+import dto.response.PacienteResponseDto;
 
 public class PacienteMapper {
 
@@ -27,5 +28,18 @@ public class PacienteMapper {
 		
 		return paciente;
 	}
+	
+	
+	public static PacienteResponseDto toResponseDto(Paciente paciente) {
+        PacienteResponseDto dto = new PacienteResponseDto();
+        dto.setId(paciente.getId());
+        dto.setNombre(paciente.getNombre());
+        dto.setApellido(paciente.getApellido());
+        dto.setDni(paciente.getDni());
+        dto.setEmail(paciente.getEmail());
+        dto.setVersion(paciente.getVersion()); 
+        dto.setActivo(paciente.isActive());
+        return dto;
+    }
 	
 }
