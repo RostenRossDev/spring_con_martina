@@ -106,13 +106,13 @@ public class PacienteService  implements IPacienteService {
 	@Override
 	public List<Paciente> findActivos() {
 		// TODO Auto-generated method stub
-		return repository.findByActivoTrue();
+		return repository.findByActiveFalse();
 	}
 
 	@Override
 	public List<Paciente> findInactivos() {
 		// TODO Auto-generated method stub
-		return repository.findByActivoFalse();
+		return repository.findByActiveFalse();
 	}
 
 	
